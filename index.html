@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adediran Emmanuel | AI Engineer Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background:#1e3a8a;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:28px;
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#00e5ff;
+}
+
+/* HERO */
+
+.hero{
+    width:90%;
+    margin:auto;
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+}
+
+.left{
+    flex:1;
+}
+
+.left h1{
+    font-size:52px;
+    margin-bottom:15px;
+}
+
+.left span{
+    color:#2563eb;
+}
+
+.left h2{
+    color:#7c3aed;
+    margin-bottom:20px;
+}
+
+.left p{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.button{
+    display:inline-block;
+    padding:15px 35px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.button:hover{
+    background:#7c3aed;
+}
+
+.right{
+    flex:1;
+    text-align:center;
+}
+
+.right img{
+    width:350px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+/* SECTIONS */
+
+section{
+    padding:80px 10%;
+}
+
+section h1{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:40px;
+}
+
+/* ABOUT */
+
+#about p{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    line-height:2;
+}
+
+/* SKILLS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    background:#2563eb;
+    color:white;
+    transform:translateY(-8px);
+}
+
+/* PROJECTS */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.project{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.project img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project h3{
+    color:#2563eb;
+    padding:15px;
+}
+
+.project p{
+    padding:0 15px 20px;
+}
+          /* CONTACT */
+
+        form{
+            max-width:600px;
+            margin:auto;
+        }
+
+        input,
+        textarea{
+            width:100%;
+            padding:15px;
+            margin-bottom:20px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        textarea{
+            height:150px;
+            resize:none;
+        }
+
+        button{
+            width:100%;
+            padding:15px;
+            background:#2563eb;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:18px;
+            transition:.3s;
+        }
+
+        button:hover{
+            background:#7c3aed;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#1e3a8a;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+                padding-top:50px;
+            }
+
+            .left h1{
+                font-size:38px;
+            }
+
+            .right img{
+                width:280px;
+            }
+
+            nav{
+                flex-direction:column;
+            }
+
+            nav ul{
+                flex-wrap:wrap;
+                justify-content:center;
+                margin-top:15px;
+            }
+
+            nav ul li{
+                margin:10px;
+            }
+      
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h2 class="logo">Portfolio</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="left">
+
+<h1>Hello, I'm <span>Adediran Emmanuel</span></h1>
+
+<h2>Aspiring AI Engineer And Frontend Developer</h2>
+
+<p>
+I'm an aspiring AI Engineer and Frontend Developer passionate about creating intelligent and interactive applications.
+
+I have been learning HTML, CSS, and JavaScript to build modern, responsive websites while also studying Python and Artificial Intelligence.
+
+I enjoy building projects that mprove my skills and prepare me for a career in AI and software developments
+</p>
+
+<a href="#contact" class="button">Contact Me</a>
+
+</div>
+
+<div class="right">
+
+<img src="https://i.ibb.co/gLVY48dx/IMG-20260716-193339-219.jpg" alt="IMG-20260716-193339-219" border="0">
+</div>
+
+</section>
+
+<section id="about">
+
+<h1>About Me</h1>
+  
+  <div class="right">
+
+    
+
+</div>
+<div class="right">
+
+<p>
+  
+
+I am an aspiring AI Engineer and Frontend Developer who loves learning
+Python, Machine Learning, Deep Learning and Software Development.
+
+I am currently building projects to improve my
+skills and prepare for a career in Software Development and Artificial Intelligence.
+
+</p>
+
+</section>
+
+<section id="skills">
+
+<h1>Skills</h1>
+
+<div class="cards">
+
+<div class="card">Python</div>
+
+<div class="card">Machine Learning</div>
+
+<div class="card">Deep Learning</div>
+
+<div class="card">HTML</div>
+
+<div class="card">CSS</div>
+
+<div class="card">Responsive Web Design</div>
+
+<div class="card">JavaScript</div>
+
+<div class="card">Git & GitHub</div>
+
+<div class="card">Problem Solving</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h1>Projects</h1>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://i.ibb.co/KjD4NQrV/IMG-20260716-184450-556.png" alt="IMG-20260716-184450-556" border="0" /></a>
+
+<h3>AI Chatbot</h3>
+
+<p>An intelligent chatbot built with Artificial Intelligence.</p>
+
+</div>
+
+<div class="project">
+
+<img src="https://i.ibb.co/QvQK40PS/IMG-20260716-184955-529.png" alt="IMG-20260716-184955-529" border="0">
+    
+<h3>Image Recognition</h3>
+
+<p>A Deep Learning model that recognizes images.</p>
+
+</div>
+
+<div class="project">
+
+<img src="https://i.ibb.co/tTK0bbPP/IMG-20260716-192750-523.png" alt="IMG-20260716-192750-523" border="0">
+
+<h3>Recommendation System</h3>
+
+<p>An AI system that recommends products and movies.</p>
+
+</div>
+<div class="project">
+<img src="https://i.ibb.co/PsTYC58M/IMG-20260716-195245-067.png" alt="IMG-20260716-195245-067" border="0">
+    
+    <h3>Sentiment Analyst</h3>
+    <p>This is an AI application that determines the emotion or opinion expressed in text</p>
+</div>
+ 
+</div>
+
+</section>
+  <section id="contact">
+
+    <h1>Contact Me</h1>
+
+    <form action="https://formspree.io/f/xgogzarz" method="POST">
+        
+        <input type="text" name="name" placeholder="Your Name" required>
+
+        <input type="email" name="email" placeholder="Your Email" required>
+
+        <textarea name="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <p>&copy; 2026 Adediran Emmanuel | AI Engineer Portfolio</p>
+
+</footer>
+
+<script>
+
+// Typing Effect
+const text = "Aspiring AI Engineer And Frontend Developer";
+const title = document.querySelector(".left h2");
+
+let index = 0;
+title.textContent = "";
+
+function typeWriter() {
+    if (index < text.length) {
+        title.textContent += text.charAt(index);
+        index++;
+        setTimeout(typeWriter, 100);
+    }
+}
+
+window.onload = typeWriter;
+
+// Contact Form
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    alert("✅ Thank you! Your message has been sent.");
+
+    form.reset();
+});
+
+// Scroll Animation
+const cards = document.querySelectorAll(".card, .project");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+cards.forEach(card => {
+    card.style.opacity = "0";
+    card.style.transform = "translateY(40px)";
+    card.style.transition = "all 0.6s ease";
+    observer.observe(card);
+});
+
+// Floating Hero Image
+const heroImage = document.querySelector(".right img");
+
+let angle = 0;
+
+setInterval(() => {
+    angle += 0.03;
+    heroImage.style.transform =
+        `translateY(${Math.sin(angle) * 8}px)`;
+}, 20);
+
+// Button Hover Animation
+const button = document.querySelector(".button");
+
+button.addEventListener("mouseover", () => {
+    button.style.transform = "scale(1.05)";
+});
+
+button.addEventListener("mouseout", () => {
+    button.style.transform = "scale(1)";
+});
+
+// Active Navigation Link
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll("nav ul li a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 120;
+
+        if (window.pageYOffset >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
